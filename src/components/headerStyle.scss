@@ -1,0 +1,186 @@
+:root {
+  --bg1: #0B0F2F;
+  --bg2: #241F47;
+
+  --glass-light: rgba(255, 255, 255, 0.15);
+  --glass-strong: rgba(255, 255, 255, 0.05);
+
+  --text-main: #ffffff;
+  --text-muted: #b8b8d2;
+
+  --accent: #7b5bff; // neon violet
+  --accent-glow: rgba(123, 91, 255, 0.45);
+
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+  padding: 34px;
+  color: var(--text-main);
+}
+
+
+
+.wrap {
+  width: 100%;
+  max-width: 420px;
+
+  background: url("/public/A_digital_image_of_a_cosmic_scene.png");
+  background-size: cover;
+  background-position: center;
+
+  border-radius: 20px;
+  padding: 28px;
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow:
+    0 0 25px rgba(0, 0, 0, 0.3),
+    0 0 60px rgba(123, 91, 255, 0.3);
+
+  position: relative;
+}
+
+
+.header {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.3);
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.head-text h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.bio {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 22px;
+
+  .link-btn {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 14px;
+    cursor: pointer;
+
+    transition: 0.25s ease;
+    backdrop-filter: blur(10px);
+
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+
+    &:hover {
+      transform: translateY(-4px);
+      background: rgba(255, 255, 255, 0.12);
+      box-shadow: 0 0 16px var(--accent-glow);
+    }
+
+    .icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.12);
+
+      svg {
+        width: 20px;
+        height: 20px;
+        color: #fff;
+      }
+    }
+
+    .meta {
+      display: flex;
+      flex-direction: column;
+      row-gap: 1.2px;
+      .muted {
+        color: var(--text-muted);
+        font-size: 12px;
+        font-weight: 400;
+      }
+    }
+  }
+}
+
+.actions {
+  margin-top: 18px;
+
+  .small-btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: 0.25s ease;
+    backdrop-filter: blur(8px);
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.18);
+      box-shadow: 0 0 14px var(--accent-glow);
+    }
+  }
+}
+@media (max-width:416px) {
+  .bio{
+    width: 176px;
+    line-height: 16px;
+  }
+}
